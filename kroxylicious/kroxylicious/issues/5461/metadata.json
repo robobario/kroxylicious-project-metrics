@@ -1,0 +1,9 @@
+{
+  "number": 5461,
+  "title": "operator: port name 'shared-sni-proxy-protocol-port' exceeds Kubernetes 15-character limit",
+  "state": "open",
+  "labels": [
+    "kind/bug",
+    "kube/operator"
+  ]
+}
