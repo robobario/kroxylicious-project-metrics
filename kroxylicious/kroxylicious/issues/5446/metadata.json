@@ -1,0 +1,9 @@
+{
+  "number": 5446,
+  "title": "build(deps): bump io.micrometer:micrometer-bom from 1.17.2 to 1.18.0",
+  "state": "open",
+  "labels": [
+    "dependencies",
+    "java"
+  ]
+}
