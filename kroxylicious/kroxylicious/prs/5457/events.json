@@ -18,5 +18,15 @@
     "type": "comment",
     "timestamp": "2026-11-28T12:04:36Z",
     "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "reviewed",
+    "timestamp": "2026-11-30T02:18:57Z",
+    "actor": "tombentley"
+  },
+  {
+    "type": "closed_merged",
+    "timestamp": "2026-11-30T03:32:57Z",
+    "actor": null
   }
 ]
