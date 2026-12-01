@@ -1,0 +1,17 @@
+[
+  {
+    "type": "created",
+    "timestamp": "2026-12-01T01:02:26Z",
+    "actor": "tombentley"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-01T03:30:54Z",
+    "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-01T03:33:10Z",
+    "actor": "sonarqubecloud[bot]"
+  }
+]

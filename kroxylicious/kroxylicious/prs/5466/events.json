@@ -38,5 +38,10 @@
     "type": "closed_merged",
     "timestamp": "2026-11-30T15:50:55Z",
     "actor": null
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-01T03:17:16Z",
+    "actor": "tombentley"
   }
 ]
