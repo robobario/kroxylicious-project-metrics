@@ -1,0 +1,12 @@
+{
+  "number": 5481,
+  "title": "[0.24.x] chore: backport logchange config updates to v0.24",
+  "author": "robobario",
+  "labels": [],
+  "target_branch": "release/v0.24",
+  "created_at": "2026-12-01T22:04:59Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "type": "created",
+    "timestamp": "2026-12-01T22:04:59Z",
+    "actor": "robobario"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2026-12-01T22:05:00Z",
+    "actor": "robobario"
+  },
+  {
+    "type": "reviewed",
+    "timestamp": "2026-12-02T10:52:21Z",
+    "actor": "k-wall"
+  }
+]

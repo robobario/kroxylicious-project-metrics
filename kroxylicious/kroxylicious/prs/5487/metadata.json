@@ -1,0 +1,12 @@
+{
+  "number": 5487,
+  "title": "ci(docs-tests): skip documentation tests on PRs with no relevant changes",
+  "author": "franvila",
+  "labels": [],
+  "target_branch": "main",
+  "created_at": "2026-12-02T10:57:23Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

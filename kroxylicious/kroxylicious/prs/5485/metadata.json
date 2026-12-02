@@ -1,0 +1,12 @@
+{
+  "number": 5485,
+  "title": "ci: split lint workflow into parallel jobs to reduce wall-clock time",
+  "author": "franvila",
+  "labels": [],
+  "target_branch": "main",
+  "created_at": "2026-12-02T09:34:45Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

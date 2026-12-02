@@ -1,0 +1,12 @@
+{
+  "number": 5477,
+  "title": "build(deps): bump com.google.guava:guava from 33.7.1-jre to 33.7.2-jr\u2026",
+  "author": "robobario",
+  "labels": [],
+  "target_branch": "release/v0.24",
+  "created_at": "2026-12-01T21:34:46Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

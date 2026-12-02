@@ -23,5 +23,10 @@
     "type": "reviewed",
     "timestamp": "2026-12-01T11:43:36Z",
     "actor": "franvila"
+  },
+  {
+    "type": "closed_merged",
+    "timestamp": "2026-12-01T13:32:34Z",
+    "actor": null
   }
 ]
