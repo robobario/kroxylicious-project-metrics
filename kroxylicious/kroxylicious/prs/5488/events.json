@@ -1,0 +1,32 @@
+[
+  {
+    "type": "created",
+    "timestamp": "2026-12-02T14:59:21Z",
+    "actor": "k-wall"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2026-12-02T14:59:22Z",
+    "actor": "k-wall"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-02T15:03:44Z",
+    "actor": "k-wall"
+  },
+  {
+    "type": "closed_unmerged",
+    "timestamp": "2026-12-02T15:03:46Z",
+    "actor": null
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-02T15:37:04Z",
+    "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-02T15:39:28Z",
+    "actor": "sonarqubecloud[bot]"
+  }
+]

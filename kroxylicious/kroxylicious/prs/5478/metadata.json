@@ -1,12 +1,12 @@
 {
   "number": 5478,
-  "title": "build(deps): bump com.fasterxml.jackson:jackson-bom from 2.22.3 to 2.\u2026",
+  "title": "[0.24.x] build(deps): bump com.fasterxml.jackson:jackson-bom from 2.22.3 to 2.\u2026",
   "author": "robobario",
   "labels": [],
   "target_branch": "release/v0.24",
   "created_at": "2026-12-01T21:38:20Z",
-  "state": "open",
-  "merged": false,
+  "state": "closed",
+  "merged": true,
   "draft": false,
   "linked_issues": []
 }

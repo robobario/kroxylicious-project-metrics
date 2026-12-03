@@ -8,5 +8,25 @@
     "type": "review_requested",
     "timestamp": "2026-12-02T10:57:23Z",
     "actor": "franvila"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-02T11:26:15Z",
+    "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-02T11:28:10Z",
+    "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "reviewed",
+    "timestamp": "2026-12-02T11:35:42Z",
+    "actor": "k-wall"
+  },
+  {
+    "type": "closed_unmerged",
+    "timestamp": "2026-12-02T11:39:01Z",
+    "actor": null
   }
 ]
