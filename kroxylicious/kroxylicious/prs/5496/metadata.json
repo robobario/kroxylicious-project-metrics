@@ -1,0 +1,12 @@
+{
+  "number": 5496,
+  "title": "[0.24.x] build(deps): bump netty.version from 4.2.18.Final to 4.2.19.Final (#5\u2026",
+  "author": "robobario",
+  "labels": [],
+  "target_branch": "release/v0.24",
+  "created_at": "2026-12-03T20:05:52Z",
+  "state": "closed",
+  "merged": true,
+  "draft": false,
+  "linked_issues": []
+}

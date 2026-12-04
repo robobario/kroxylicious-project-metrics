@@ -1,0 +1,15 @@
+{
+  "number": 5495,
+  "title": "test(it): align ProxyProtocolIT success timeouts with suite convention",
+  "author": "k-wall",
+  "labels": [
+    "test",
+    "DO-NOT-MERGE"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-03T14:41:24Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

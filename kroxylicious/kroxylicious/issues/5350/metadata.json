@@ -1,0 +1,10 @@
+{
+  "number": 5350,
+  "title": "Add operator upgrade system tests",
+  "state": "open",
+  "labels": [
+    "triaged",
+    "test/system-test",
+    "kube/operator"
+  ]
+}

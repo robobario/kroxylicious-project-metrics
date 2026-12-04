@@ -1,0 +1,14 @@
+{
+  "number": 5494,
+  "title": "test(systemtests): add operator upgrade system test",
+  "author": "franvila",
+  "labels": [],
+  "target_branch": "main",
+  "created_at": "2026-12-03T13:53:34Z",
+  "state": "open",
+  "merged": false,
+  "draft": true,
+  "linked_issues": [
+    5350
+  ]
+}
