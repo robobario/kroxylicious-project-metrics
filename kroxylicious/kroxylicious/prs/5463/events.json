@@ -13,5 +13,10 @@
     "type": "comment",
     "timestamp": "2026-11-30T13:27:55Z",
     "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2026-12-04T17:09:55Z",
+    "actor": "k-wall"
   }
 ]
