@@ -1,0 +1,15 @@
+{
+  "number": 5507,
+  "title": "build(deps): bump apicurio-registry.version from 3.3.5 to 3.3.6",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-05T03:32:45Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}
