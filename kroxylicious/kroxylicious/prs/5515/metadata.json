@@ -1,0 +1,14 @@
+{
+  "number": 5515,
+  "title": "chore(deps): update dependency jbangdev/jbang to v0.144.0",
+  "author": "kroxylicious-robot",
+  "labels": [
+    "dependencies"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-05T11:32:07Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}
