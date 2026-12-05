@@ -8,5 +8,10 @@
     "type": "review_requested",
     "timestamp": "2026-12-04T14:49:40Z",
     "actor": "k-wall"
+  },
+  {
+    "type": "closed_merged",
+    "timestamp": "2026-12-04T17:32:38Z",
+    "actor": null
   }
 ]
