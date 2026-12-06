@@ -1,0 +1,10 @@
+{
+  "number": 4323,
+  "title": "Validate DNS validity of generated advertised broker hostnames",
+  "state": "open",
+  "labels": [
+    "help wanted",
+    "triaged",
+    "runtime"
+  ]
+}

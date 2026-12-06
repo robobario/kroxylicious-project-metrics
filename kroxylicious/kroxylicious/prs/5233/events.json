@@ -43,5 +43,15 @@
     "type": "reviewed",
     "timestamp": "2026-10-30T03:31:32Z",
     "actor": "robobario"
+  },
+  {
+    "type": "closed_unmerged",
+    "timestamp": "2026-12-06T21:08:45Z",
+    "actor": null
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-06T21:08:46Z",
+    "actor": "tombentley"
   }
 ]

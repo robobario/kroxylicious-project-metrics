@@ -1,0 +1,14 @@
+{
+  "number": 5517,
+  "title": "fix(runtime): validate gateway bootstrap and broker hosts are valid",
+  "author": "RafaelReia",
+  "labels": [],
+  "target_branch": "main",
+  "created_at": "2026-12-06T18:17:18Z",
+  "state": "open",
+  "merged": false,
+  "draft": true,
+  "linked_issues": [
+    4323
+  ]
+}
