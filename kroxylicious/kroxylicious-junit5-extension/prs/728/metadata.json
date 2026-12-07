@@ -1,0 +1,15 @@
+{
+  "number": 728,
+  "title": "chore(deps): Bump junit.version from 5.14.4 to 5.14.5",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-07T05:02:51Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

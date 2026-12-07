@@ -1,0 +1,15 @@
+{
+  "number": 729,
+  "title": "chore(deps): Bump org.awaitility:awaitility from 4.3.0 to 4.4.0",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-07T05:03:03Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}
