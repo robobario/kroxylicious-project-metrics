@@ -48,5 +48,10 @@
     "type": "comment",
     "timestamp": "2026-12-08T12:20:23Z",
     "actor": "k-wall"
+  },
+  {
+    "type": "closed_unmerged",
+    "timestamp": "2026-12-08T17:12:15Z",
+    "actor": null
   }
 ]
