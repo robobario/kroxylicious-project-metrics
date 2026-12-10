@@ -2,7 +2,9 @@
   "number": 5520,
   "title": "feat(operator): generate NetworkPolicies for proxies ",
   "author": "tombentley",
-  "labels": [],
+  "labels": [
+    "kube/operator"
+  ],
   "target_branch": "epic/kpnp",
   "created_at": "2026-12-08T01:03:55Z",
   "state": "open",
