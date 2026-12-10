@@ -1,0 +1,9 @@
+{
+  "number": 5491,
+  "title": "Report the negotiated TLS named group instead of `not_available`",
+  "state": "open",
+  "labels": [
+    "triaged",
+    "observability"
+  ]
+}
