@@ -1,0 +1,10 @@
+{
+  "number": 4050,
+  "title": "EndpointRegistry uses object identity for gateway lookups",
+  "state": "open",
+  "labels": [
+    "help wanted",
+    "triaged",
+    "kind/refactoring"
+  ]
+}

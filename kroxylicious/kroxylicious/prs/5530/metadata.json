@@ -1,0 +1,12 @@
+{
+  "number": 5530,
+  "title": "feat(operator): generate NetworkPolicies for ingress mechanisms",
+  "author": "tombentley",
+  "labels": [],
+  "target_branch": "epic/kpnp",
+  "created_at": "2026-12-11T03:17:52Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}
