@@ -1,0 +1,15 @@
+{
+  "number": 5542,
+  "title": "build(deps): bump org.codehaus.plexus:plexus-build-api from 1.2.0 to 1.4.0",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-12T03:34:13Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

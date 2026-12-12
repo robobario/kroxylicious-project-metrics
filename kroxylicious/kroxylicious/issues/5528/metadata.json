@@ -1,0 +1,10 @@
+{
+  "number": 5528,
+  "title": "Incorrect use of `ProduceResponseData...recordErrors`",
+  "state": "open",
+  "labels": [
+    "kind/bug",
+    "filter/record-encryption",
+    "filter/record-validation"
+  ]
+}
