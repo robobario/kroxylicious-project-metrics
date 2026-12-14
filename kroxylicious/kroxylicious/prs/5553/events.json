@@ -8,5 +8,10 @@
     "type": "review_requested",
     "timestamp": "2026-12-12T17:46:19Z",
     "actor": "kroxylicious-robot"
+  },
+  {
+    "type": "reviewed",
+    "timestamp": "2026-12-14T03:52:24Z",
+    "actor": "tombentley"
   }
 ]
