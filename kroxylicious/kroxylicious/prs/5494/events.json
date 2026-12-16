@@ -3,5 +3,25 @@
     "type": "created",
     "timestamp": "2026-12-03T13:53:34Z",
     "actor": "franvila"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2026-12-15T14:35:08Z",
+    "actor": "franvila"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-15T14:35:37Z",
+    "actor": "franvila"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-15T14:46:10Z",
+    "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-15T14:48:00Z",
+    "actor": "sonarqubecloud[bot]"
   }
 ]
