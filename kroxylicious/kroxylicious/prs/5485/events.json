@@ -48,5 +48,15 @@
     "type": "comment",
     "timestamp": "2026-12-15T14:59:17Z",
     "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "reviewed",
+    "timestamp": "2026-12-16T10:38:41Z",
+    "actor": "k-wall"
+  },
+  {
+    "type": "closed_merged",
+    "timestamp": "2026-12-16T11:10:11Z",
+    "actor": null
   }
 ]
