@@ -23,5 +23,10 @@
     "type": "comment",
     "timestamp": "2026-12-17T09:14:21Z",
     "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "closed_merged",
+    "timestamp": "2026-12-17T10:02:15Z",
+    "actor": null
   }
 ]
