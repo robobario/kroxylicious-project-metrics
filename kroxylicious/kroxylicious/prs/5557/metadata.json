@@ -1,0 +1,14 @@
+{
+  "number": 5557,
+  "title": "chore(deps): update ghcr.io/navikt/mock-oauth2-server:8.0.1 docker digest to f497ebd",
+  "author": "kroxylicious-robot",
+  "labels": [
+    "dependencies"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-17T06:14:35Z",
+  "state": "closed",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

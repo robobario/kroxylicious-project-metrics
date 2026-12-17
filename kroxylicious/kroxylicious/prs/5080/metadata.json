@@ -1,6 +1,6 @@
 {
   "number": 5080,
-  "title": "chore(deps): update dependency kubernetes/kubernetes to v1.37.4",
+  "title": "chore(deps): update dependency kubernetes/kubernetes to v1.38.0",
   "author": "kroxylicious-robot",
   "labels": [
     "dependencies",

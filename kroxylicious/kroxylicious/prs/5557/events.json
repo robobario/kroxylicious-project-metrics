@@ -1,0 +1,22 @@
+[
+  {
+    "type": "created",
+    "timestamp": "2026-12-17T06:14:35Z",
+    "actor": "kroxylicious-robot"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2026-12-17T06:14:36Z",
+    "actor": "kroxylicious-robot"
+  },
+  {
+    "type": "closed_unmerged",
+    "timestamp": "2026-12-17T06:20:06Z",
+    "actor": null
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-17T06:20:06Z",
+    "actor": "franvila"
+  }
+]
