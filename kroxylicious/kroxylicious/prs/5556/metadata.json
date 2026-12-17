@@ -1,0 +1,14 @@
+{
+  "number": 5556,
+  "title": "ci: stop persisting checkout credentials in push workflows",
+  "author": "mvanhorn",
+  "labels": [],
+  "target_branch": "main",
+  "created_at": "2026-12-17T01:22:00Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": [
+    5464
+  ]
+}

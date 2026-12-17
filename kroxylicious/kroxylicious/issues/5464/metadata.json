@@ -1,0 +1,9 @@
+{
+  "number": 5464,
+  "title": "ci: Further reduce Github credential visibility",
+  "state": "open",
+  "labels": [
+    "triaged",
+    "dev/github_actions"
+  ]
+}
