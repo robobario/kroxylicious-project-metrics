@@ -1,0 +1,14 @@
+{
+  "number": 5567,
+  "title": "chore(deps): update quay.io/kroxylicious/proxy:0.27.0-snapshot docker digest to 3db017a",
+  "author": "kroxylicious-robot",
+  "labels": [
+    "dependencies"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-18T05:43:05Z",
+  "state": "closed",
+  "merged": true,
+  "draft": false,
+  "linked_issues": []
+}

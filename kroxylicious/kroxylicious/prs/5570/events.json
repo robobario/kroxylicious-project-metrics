@@ -1,0 +1,32 @@
+[
+  {
+    "type": "created",
+    "timestamp": "2026-12-18T05:44:09Z",
+    "actor": "kroxylicious-robot"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2026-12-18T05:44:10Z",
+    "actor": "kroxylicious-robot"
+  },
+  {
+    "type": "closed_unmerged",
+    "timestamp": "2026-12-18T05:54:08Z",
+    "actor": null
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-18T05:54:08Z",
+    "actor": "franvila"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-18T06:17:30Z",
+    "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-18T06:19:11Z",
+    "actor": "sonarqubecloud[bot]"
+  }
+]
