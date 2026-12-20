@@ -1,0 +1,12 @@
+{
+  "number": 5582,
+  "title": "feat(operator): generate NetworkPolicies for openShiftRoute",
+  "author": "tombentley",
+  "labels": [],
+  "target_branch": "epic/kpnp",
+  "created_at": "2026-12-20T20:07:48Z",
+  "state": "open",
+  "merged": false,
+  "draft": true,
+  "linked_issues": []
+}
