@@ -1,0 +1,15 @@
+{
+  "number": 733,
+  "title": "chore(deps): Bump io.netty:netty-pkitesting from 4.2.21.Final to 4.2.22.Final",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-21T05:02:53Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}
