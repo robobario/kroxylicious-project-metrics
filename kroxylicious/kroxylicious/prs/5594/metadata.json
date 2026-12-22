@@ -1,0 +1,15 @@
+{
+  "number": 5594,
+  "title": "build(deps): bump renovatebot/github-action from 48.0.2 to 48.0.3",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "dev/github_actions"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-22T11:32:23Z",
+  "state": "closed",
+  "merged": true,
+  "draft": false,
+  "linked_issues": []
+}
