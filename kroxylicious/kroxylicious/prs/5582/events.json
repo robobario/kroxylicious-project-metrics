@@ -28,5 +28,15 @@
     "type": "review_requested",
     "timestamp": "2026-12-20T22:29:12Z",
     "actor": "tombentley"
+  },
+  {
+    "type": "reviewed",
+    "timestamp": "2026-12-23T09:57:30Z",
+    "actor": "k-wall"
+  },
+  {
+    "type": "reviewed",
+    "timestamp": "2026-12-23T10:09:58Z",
+    "actor": "k-wall"
   }
 ]
