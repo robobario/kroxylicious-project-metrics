@@ -1,0 +1,12 @@
+[
+  {
+    "type": "created",
+    "timestamp": "2026-12-23T22:29:41Z",
+    "actor": "dependabot[bot]"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2026-12-23T22:29:42Z",
+    "actor": "dependabot[bot]"
+  }
+]

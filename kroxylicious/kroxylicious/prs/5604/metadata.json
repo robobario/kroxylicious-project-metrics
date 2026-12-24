@@ -1,0 +1,15 @@
+{
+  "number": 5604,
+  "title": "build(deps): bump org.apache.kafka:kafka-clients from 4.2.0 to 4.2.2 in /kroxylicious-proxy-core/kroxylicious-migrations",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-23T22:29:41Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}
