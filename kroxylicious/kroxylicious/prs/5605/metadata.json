@@ -1,0 +1,12 @@
+{
+  "number": 5605,
+  "title": "fix(images): override labels inherited from the UBI base image",
+  "author": "MayankYadav-1",
+  "labels": [],
+  "target_branch": "main",
+  "created_at": "2026-12-24T11:10:07Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}
