@@ -1,0 +1,15 @@
+{
+  "number": 5614,
+  "title": "build(deps-dev): bump com.google.protobuf:protobuf-java from 4.37.0 to 4.37.1",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-26T03:33:05Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

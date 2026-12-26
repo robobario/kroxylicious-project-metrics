@@ -1,0 +1,15 @@
+{
+  "number": 5615,
+  "title": "build(deps): bump com.fasterxml.jackson:jackson-bom from 2.23.0 to 2.23.1",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-26T03:33:10Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

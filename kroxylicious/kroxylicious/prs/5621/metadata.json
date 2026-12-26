@@ -1,0 +1,15 @@
+{
+  "number": 5621,
+  "title": "build(deps): bump io.fabric8:java-generator-maven-plugin from 7.4.0 to 7.9.1",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-26T03:34:25Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

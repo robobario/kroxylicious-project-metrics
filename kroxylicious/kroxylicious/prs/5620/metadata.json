@@ -1,0 +1,15 @@
+{
+  "number": 5620,
+  "title": "build(deps): bump errorprone.version from 2.53.0 to 2.54.0",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-26T03:34:21Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

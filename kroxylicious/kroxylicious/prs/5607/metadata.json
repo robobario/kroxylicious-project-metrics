@@ -1,0 +1,15 @@
+{
+  "number": 5607,
+  "title": "build(deps): bump step-security/harden-runner from 2.24.0 to 2.24.1",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "dev/github_actions"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-26T03:32:06Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}

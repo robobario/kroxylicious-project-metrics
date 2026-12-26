@@ -1,0 +1,15 @@
+{
+  "number": 5618,
+  "title": "build(deps): bump lowkey.version from 7.4.30 to 7.4.38",
+  "author": "dependabot[bot]",
+  "labels": [
+    "dependencies",
+    "java"
+  ],
+  "target_branch": "main",
+  "created_at": "2026-12-26T03:33:56Z",
+  "state": "open",
+  "merged": false,
+  "draft": false,
+  "linked_issues": []
+}
