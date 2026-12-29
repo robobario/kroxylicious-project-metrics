@@ -53,5 +53,15 @@
     "type": "reviewed",
     "timestamp": "2026-12-23T14:30:27Z",
     "actor": "k-wall"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2026-12-28T22:30:49Z",
+    "actor": "tombentley"
+  },
+  {
+    "type": "closed_merged",
+    "timestamp": "2026-12-28T22:31:07Z",
+    "actor": null
   }
 ]
