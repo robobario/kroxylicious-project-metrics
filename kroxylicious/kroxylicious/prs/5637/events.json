@@ -1,0 +1,22 @@
+[
+  {
+    "type": "created",
+    "timestamp": "2027-01-02T09:55:50Z",
+    "actor": "kroxylicious-robot"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2027-01-02T09:55:51Z",
+    "actor": "kroxylicious-robot"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2027-01-02T10:23:02Z",
+    "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2027-01-02T10:25:20Z",
+    "actor": "sonarqubecloud[bot]"
+  }
+]
