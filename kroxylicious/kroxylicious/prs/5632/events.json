@@ -1,0 +1,22 @@
+[
+  {
+    "type": "created",
+    "timestamp": "2027-01-02T03:33:03Z",
+    "actor": "dependabot[bot]"
+  },
+  {
+    "type": "review_requested",
+    "timestamp": "2027-01-02T03:33:04Z",
+    "actor": "dependabot[bot]"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2027-01-02T04:24:48Z",
+    "actor": "sonarqubecloud[bot]"
+  },
+  {
+    "type": "comment",
+    "timestamp": "2027-01-02T04:26:13Z",
+    "actor": "sonarqubecloud[bot]"
+  }
+]
